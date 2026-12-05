@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscador de repuestos · Woodwind</title>
+
+  <script type="module" src="./part-widget.js"></script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f1e9;
+      --surface: #fffdf9;
+      --ink: #29251f;
+      --muted: #71695e;
+      --line: #e4dbce;
+      --wood: #794a2c;
+      --brass: #ad7b3f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 85% 4%, #e8ddca 0, transparent 34rem),
+        var(--paper);
+      color: var(--ink);
+      font: 16px/1.55 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(100% - 32px, 960px);
+      margin: 0 auto;
+      padding: 48px 0 36px;
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 180px;
+      align-items: center;
+      gap: 20px;
+      overflow: hidden;
+      padding: clamp(24px, 5vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 16px 42px #39230c12;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--wood);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 620px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 600;
+      letter-spacing: -.035em;
+      line-height: 1.08;
+    }
+
+    .intro {
+      max-width: 590px;
+      margin: 16px 0 0;
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .tags span {
+      padding: 5px 11px;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      background: #faf6ef;
+      color: #5f4b37;
+      font-size: 13px;
+    }
+
+    .instrument {
+      width: 100%;
+      max-width: 170px;
+      justify-self: center;
+    }
+
+    .search {
+      margin-top: 22px;
+      padding: clamp(18px, 4vw, 30px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--surface);
+      box-shadow: 0 12px 32px #39230c0d;
+    }
+
+    .section-heading {
+      margin-bottom: 16px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 25px;
+      font-weight: 600;
+    }
+
+    .section-heading p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    part-widget {
+      --pw-bg: var(--surface);
+      --pw-fg: var(--ink);
+      --pw-muted: var(--muted);
+      --pw-border: var(--line);
+      --pw-accent: var(--wood);
+      --pw-card: #faf6ef;
+    }
+
+    footer {
+      padding: 18px 4px 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .footer-sticker{
+    width:min(240px,52vw);
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin-left:auto;
+    opacity:.86
+    }
+
+    @media (max-width: 620px) {
+      main {
+        width: min(100% - 20px, 960px);
+        padding-top: 16px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .instrument {
+        position: absolute;
+        right: 12px;
+        bottom: 8px;
+        width: 86px;
+        opacity: .16;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Woodwind · taller y repuestos</p>
+        <h1>Encuentra la pieza adecuada para tu instrumento</h1>
+        <p class="intro">
+          Busca por referencia, descripción, modelo, llave o medida en el
+          catálogo de repuestos Buffet Crampon.
+        </p>
+        <div class="tags" aria-label="Detalles del catálogo">
+          <span>Edición 2018</span>
+          <span>Clarinete y oboe</span>
+          <span>620 referencias</span>
+        </div>
+      </div>
+
+      <svg class="instrument" viewBox="0 0 180 220" aria-hidden="true">
+        <circle cx="90" cy="110" r="88" fill="#f5eee2"/>
+        <g transform="rotate(25 90 110)" fill="none" stroke-linecap="round">
+          <path d="M90 34v125" stroke="#67452d" stroke-width="20"/>
+          <path d="M90 34v125" stroke="#b48149" stroke-width="12"/>
+          <path d="M80 158q10 9 20 0l14 27q-24 18-48 0z"
+                fill="#8a5a35" stroke="#67452d" stroke-width="4"/>
+          <path d="M79 62h22M79 92h22M79 122h22"
+                stroke="#e1bd82" stroke-width="4"/>
+          <path d="M102 74h15v12h-15M78 108H64v12h14M102 138h13v10h-13"
+                stroke="#8d713f" stroke-width="4"/>
+          <circle cx="119" cy="80" r="5" fill="#d2b16f" stroke="none"/>
+          <circle cx="62" cy="114" r="5" fill="#d2b16f" stroke="none"/>
+        </g>
+        <path d="M34 54q8-11 16 0t16 0M133 45q6-9 12 0t12 0"
+              fill="none" stroke="#ad7b3f" stroke-linecap="round" stroke-width="3"/>
+      </svg>
+    </header>
+
+    <section class="search" aria-labelledby="search-title">
+      <div class="section-heading">
+        <h2 id="search-title">Buscador de piezas</h2>
+        <p>Escribe un código, un nombre o una medida para empezar.</p>
+      </div>
+
+      <part-widget
+        src="./buffet_crampon_repair_parts_2018.json"
+        lang="es">
+      </part-widget>
+    </section>
+
+    <footer>
+      Datos del catálogo Buffet Crampon, edición 2018 · Herramienta de consulta
+      <img class="footer-sticker" src="../img/taller_logo_footer_sticker-sm.png" alt="Lab material luthiers - txellenne@gmail.com" loading="lazy" decoding="async">
+    </footer>
+  </main>
+</body>
+</html>
