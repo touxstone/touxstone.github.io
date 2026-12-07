@@ -38,7 +38,9 @@
    "Item descriptions in French and German are transcribed only for rod screws; other items carry the English description",
    "Page 19 set F13728 and page 46 floor peg tables have partly ambiguous layouts (confidence medium)",
    "Trill guide model list (F31517AG) was reconstructed from range notation such as 'BC1139/38/36'",
-   "No prices, no supplier data and no stock status: those belong to the supplier layer of the project"
+   "No prices, no supplier data and no stock status: those belong to the supplier layer of the project",
+   "School key numbers are linked to Buffet E11 diagram items, but diagram items are not linked to OEM codes: the E11 parts list is needed to close the chain",
+   "Links from keys to OEM codes are candidates only (10bis to A11323; register key to A11320 and A13770): the E11 parts list or an instrument check is needed"
   ]
  },
  "sections": {
@@ -913,14 +915,476 @@
   }
  },
  "crosswalks": {
-  "school_key_numbers": {
+  "buffet_e11_diagram": {
+   "source": "Annotated image supplied by the contributor (Buffet E11 exploded view). Items are diagram numbers, NOT catalogue codes",
+   "association_method": "school number placed next to a diagram item; read by proximity, then reviewed by the contributor",
+   "nomenclature_note": "School numbering and manufacturer numbering are two independent nomenclatures. Differences such as school 7 = item 8 or school 9 = item 10 are not errors: both are aliases of the same key. Items with suffix L are lateral views of the same key. Parts without a school number keep the catalogue name.",
+   "review_status": "contributor confirmed: school 1-10, 10bis, 7bis, C, upper rings (items 11 and 12), lower rings (item 18), school 11 (item 5), school 12 = register key (item 3), keys 1 and 2 as pulsador+palanca units, and the L-view rule. No alias pending for this model"
+  },
+  "search_policy": "Users and luthiers search by community names first (anillos, anillos superiores, primer anillo superior, llave de registro); manufacturer numbering is a secondary alias.",
+  "keys": {
+   "12": {
+    "id": "school:12",
+    "label": "12",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "12",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "3",
+      "view": "main",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "llave de registro",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [
+     "A11320",
+     "A13770"
+    ],
+    "codes_status": "function_name_match_unverified",
+    "notes": "Register key in school nomenclature. The catalogue names this function 'speaker key' / 'register key' / 'clé de chalumeau': candidate codes come from that name match only"
+   },
+   "11": {
+    "id": "school:11",
+    "label": "11",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "11",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "5",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": []
+   },
    "10bis": {
-    "buffet_function_en": "Eb/Bb key (Bb clarinet)",
+    "id": "school:10bis",
+    "label": "10bis",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "10bis",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "6",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
     "codes": [
      "A11323"
     ],
-    "status": "user_reported_unverified",
-    "note": "Mapping supplied by the contributor from a school mechanics diagram; not stated in the Buffet catalogue. Buffet names keys by function, not by number."
+    "codes_status": "user_reported_unverified",
+    "notes": "Link to A11323 supplied by the contributor; not stated in the Buffet catalogue. Independent mechanical part; alternate fingering of the same note as school 10",
+    "related": [
+     "10"
+    ]
+   },
+   "10": {
+    "id": "school:10",
+    "label": "10",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "10",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "9",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [],
+    "related": [
+     "10bis"
+    ],
+    "notes": "Independent mechanical part; alternate fingering of the same note as school 10bis"
+   },
+   "9": {
+    "id": "school:9",
+    "label": "9",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "9",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "10",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": []
+   },
+   "8": {
+    "id": "school:8",
+    "label": "8",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "8",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "7",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": []
+   },
+   "7": {
+    "id": "school:7",
+    "label": "7",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "7",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "8",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [],
+    "related": [
+     "7bis"
+    ],
+    "notes": "Independent mechanical part; alternate fingering of the same note as school 7bis"
+   },
+   "7bis": {
+    "id": "school:7bis",
+    "label": "7bis",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "7bis",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "13",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [],
+    "related": [
+     "7"
+    ],
+    "notes": "Independent mechanical part; alternate fingering of the same note as school 7"
+   },
+   "6": {
+    "id": "school:6",
+    "label": "6",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "6",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "14",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": []
+   },
+   "5": {
+    "id": "school:5",
+    "label": "5",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "5",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "17",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": []
+   },
+   "3": {
+    "id": "school:3",
+    "label": "3",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "3",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "19",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": []
+   },
+   "4": {
+    "id": "school:4",
+    "label": "4",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "4",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "22",
+      "view": "main",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "22L",
+      "view": "lateral",
+      "status": "contributor_rule"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": []
+   },
+   "1": {
+    "id": "school:1",
+    "label": "1",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "1",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "20",
+      "view": "main",
+      "status": "contributor_confirmed",
+      "part": "pulsador"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "24",
+      "view": "main",
+      "status": "contributor_confirmed",
+      "part": "palanca"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "24L",
+      "view": "lateral",
+      "status": "contributor_rule",
+      "part": "palanca"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": [],
+    "notes": "One key, two mechanical parts: pulsador (item 20) and palanca (item 24); it can be fingered from either"
+   },
+   "2": {
+    "id": "school:2",
+    "label": "2",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "2",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "21",
+      "view": "main",
+      "status": "contributor_confirmed",
+      "part": "pulsador"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "25",
+      "view": "main",
+      "status": "contributor_confirmed",
+      "part": "palanca"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "21L",
+      "view": "lateral",
+      "status": "contributor_rule",
+      "part": "pulsador"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "25L",
+      "view": "lateral",
+      "status": "contributor_rule",
+      "part": "palanca"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": [],
+    "notes": "One key, two mechanical parts: pulsador (item 21) and palanca (item 25); it can be fingered from either"
+   },
+   "C": {
+    "id": "school:C",
+    "label": "C",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "C",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "27",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": [],
+    "notes": "Item 26L is a separate extra key, not part of C"
+   },
+   "anillos_inferiores": {
+    "id": "school:Anillos inferiores",
+    "label": "Anillos inferiores",
+    "aliases": [
+     {
+      "system": "school_es",
+      "value": "Anillos inferiores",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "buffet_e11_item",
+      "value": "18",
+      "view": "main",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": []
+   },
+   "ring1": {
+    "id": "ring:upper-1",
+    "label": "1er anillo superior",
+    "aliases": [
+     {
+      "system": "buffet_e11_item",
+      "value": "11",
+      "view": "main",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "1er anillo superior",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_en",
+      "value": "1st upper ring",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "primer anillo superior",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "anillos superiores",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [],
+    "notes": "Manufacturer item without school number; named by function"
+   },
+   "ring2": {
+    "id": "ring:upper-2",
+    "label": "2º anillo superior",
+    "aliases": [
+     {
+      "system": "buffet_e11_item",
+      "value": "12",
+      "view": "main",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "2º anillo superior",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_en",
+      "value": "2nd upper ring",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "segundo anillo superior",
+      "status": "contributor_confirmed"
+     },
+     {
+      "system": "name_es",
+      "value": "anillos superiores",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "upper joint (as drawn)",
+    "codes": [],
+    "notes": "Manufacturer item without school number; named by function"
+   },
+   "extra26L": {
+    "id": "extra:26L",
+    "label": "26L",
+    "aliases": [
+     {
+      "system": "buffet_e11_item",
+      "value": "26L",
+      "status": "contributor_confirmed"
+     }
+    ],
+    "where": "lower joint area (as drawn)",
+    "codes": [],
+    "notes": "Extra key offered by this clarinet model; named only by the manufacturer item until field tests with luthiers"
    }
   }
  },
@@ -4582,7 +5046,8 @@
     "status": "user_reported_unverified",
     "measured_total_length_mm": 24.0,
     "measurement_note": "Measured in situ pillar to pillar by the contributor; matches catalogue A+B = 24.0 mm",
-    "contributor_note": "10bis: upper joint, right hand, per school key numbering diagram supplied by the contributor"
+    "contributor_note": "10bis: upper joint, right hand, per school key numbering diagram supplied by the contributor",
+    "diagram_item": 6
    }
   },
   "A11324": {
