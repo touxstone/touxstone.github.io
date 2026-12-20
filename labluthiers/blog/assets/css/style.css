@@ -415,6 +415,28 @@ a:hover {
   margin-top: 34px;
 }
 
+.comments {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.comments form { display: grid; gap: 10px; margin-top: 18px; }
+.comments textarea { width: 100%; box-sizing: border-box; padding: 10px; font: inherit; resize: vertical; }
+.comments button { justify-self: start; padding: 8px 12px; cursor: pointer; }
+.comments button:disabled { cursor: default; opacity: 0.6; }
+.comments-note { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.comment-item { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.comment-toolbar { display: flex; flex-wrap: wrap; gap: 6px; }
+.comment-toolbar button { min-width: 38px; min-height: 36px; }
+.comment-preview { border-left: 3px solid var(--line); padding: 8px 12px; overflow-wrap: anywhere; }
+.comment-content { overflow-wrap: anywhere; }
+.comment-content p, .comment-preview p { margin: 0.5em 0; }
+.comment-content pre, .comment-preview pre { overflow-x: auto; }
+[data-moderation] { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line); }
+[data-moderation] p { white-space: pre-wrap; overflow-wrap: anywhere; }
+[data-moderation-list] > div { padding: 10px 0; border-bottom: 1px solid var(--line); }
+
 .site-footer {
   border-width: 1px 0 0;
   color: var(--muted);

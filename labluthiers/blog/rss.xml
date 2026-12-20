@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Cuaderno de taller</title>
+  <link>https://touxstone.github.io/labluthiers/blog/</link>
+  <description>Blog técnico-editorial sobre lutería de viento-madera: taller, mantenimiento, reparación, herramientas, fiscalidad y organización profesional.</description>
+<item>
+  <title>Del IAE a la gestión real del taller</title>
+  <link>https://touxstone.github.io/labluthiers/blog/post/iae-gestion-real-taller/</link>
+  <guid>https://touxstone.github.io/labluthiers/blog/post/iae-gestion-real-taller/</guid>
+  <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+  <description>Una lectura práctica de la estimación directa, los gastos deducibles, los libros registro y la trazabilidad económica del taller.</description>
+</item>
+<item>
+  <title>Estimación directa para talleres de reparación</title>
+  <link>https://touxstone.github.io/labluthiers/blog/post/estimacion-directa-talleres-reparacion/</link>
+  <guid>https://touxstone.github.io/labluthiers/blog/post/estimacion-directa-talleres-reparacion/</guid>
+  <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+  <description>Análisis práctico de por qué la reparación de instrumentos musicales queda fuera de módulos y cómo afecta al taller.</description>
+</item>
+<item>
+  <title>El epígrafe 691.9 y los talleres de reparación</title>
+  <link>https://touxstone.github.io/labluthiers/blog/post/epigrafe-691-9-talleres-reparacion/</link>
+  <guid>https://touxstone.github.io/labluthiers/blog/post/epigrafe-691-9-talleres-reparacion/</guid>
+  <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+  <description>Una invitación al debate sobre la clasificación fiscal de los talleres independientes de reparación de instrumentos musicales.</description>
+</item>
+<item>
+  <title>La reparación artesanal ante el IAE</title>
+  <link>https://touxstone.github.io/labluthiers/blog/post/reparacion-artesanal-instrumentos-iae/</link>
+  <guid>https://touxstone.github.io/labluthiers/blog/post/reparacion-artesanal-instrumentos-iae/</guid>
+  <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+  <description>Documento de trabajo sobre el encuadre fiscal de la reparación independiente de instrumentos de viento-madera.</description>
+</item>
+</channel>
+</rss>
